@@ -1,0 +1,194 @@
+[
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/CDC.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/CDC.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/CDC.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/CDC.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/HardwareSerial.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/HardwareSerial.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/HardwareSerial0.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial0.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial0.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/HardwareSerial0.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/HardwareSerial1.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial1.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial1.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/HardwareSerial1.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/HardwareSerial2.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial2.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial2.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/HardwareSerial2.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/HardwareSerial3.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial3.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial3.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/HardwareSerial3.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/IPAddress.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/IPAddress.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/IPAddress.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/IPAddress.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/PluggableUSB.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/PluggableUSB.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/PluggableUSB.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/PluggableUSB.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/Print.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Print.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Print.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/Print.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/Stream.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Stream.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Stream.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/Stream.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/Tone.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Tone.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/Tone.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/Tone.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/USBCore.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/USBCore.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/USBCore.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/USBCore.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/WInterrupts.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WInterrupts.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WInterrupts.c",
+        "output": ".pio/build/uno/FrameworkArduino/WInterrupts.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/WMath.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WMath.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WMath.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/WMath.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/WString.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WString.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/WString.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/WString.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/abi.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/abi.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/abi.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/abi.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/hooks.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/hooks.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/hooks.c",
+        "output": ".pio/build/uno/FrameworkArduino/hooks.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/main.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/main.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/main.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/FrameworkArduino/new.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/new.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/new.cpp",
+        "output": ".pio/build/uno/FrameworkArduino/new.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/wiring.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring.c",
+        "output": ".pio/build/uno/FrameworkArduino/wiring.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/wiring_analog.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_analog.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_analog.c",
+        "output": ".pio/build/uno/FrameworkArduino/wiring_analog.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/wiring_digital.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_digital.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_digital.c",
+        "output": ".pio/build/uno/FrameworkArduino/wiring_digital.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -mmcu=atmega328p -x assembler-with-cpp -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard -c -o .pio/build/uno/FrameworkArduino/wiring_pulse.S.o /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.S",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.S",
+        "output": ".pio/build/uno/FrameworkArduino/wiring_pulse.S.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/wiring_pulse.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.c",
+        "output": ".pio/build/uno/FrameworkArduino/wiring_pulse.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/uno/FrameworkArduino/wiring_shift.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_shift.c",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_shift.c",
+        "output": ".pio/build/uno/FrameworkArduino/wiring_shift.c.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/libe46/SPI/SPI.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard /Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src/SPI.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src/SPI.cpp",
+        "output": ".pio/build/uno/libe46/SPI/SPI.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/lib2be/LT_SPI/LT_SPI.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Ilib/LT_SPI -Ilib/Linduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard lib/LT_SPI/LT_SPI.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "lib/LT_SPI/LT_SPI.cpp",
+        "output": ".pio/build/uno/lib2be/LT_SPI/LT_SPI.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/lib177/LTC681x/LTC681x.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Ilib/LTC681x -Ilib/LT_SPI -Ilib/Linduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard lib/LTC681x/LTC681x.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "lib/LTC681x/LTC681x.cpp",
+        "output": ".pio/build/uno/lib177/LTC681x/LTC681x.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/lib177/LTC681x/bms_hardware.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Ilib/LTC681x -Ilib/LT_SPI -Ilib/Linduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard lib/LTC681x/bms_hardware.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "lib/LTC681x/bms_hardware.cpp",
+        "output": ".pio/build/uno/lib177/LTC681x/bms_hardware.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/libdb7/LTC6813/LTC6813.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Ilib/LTC6813 -Ilib/LTC681x -Ilib/LT_SPI -Ilib/Linduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard lib/LTC6813/LTC6813.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "lib/LTC6813/LTC6813.cpp",
+        "output": ".pio/build/uno/libdb7/LTC6813/LTC6813.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/lib8f7/UserInterface/UserInterface.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Ilib/UserInterface -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard lib/UserInterface/UserInterface.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "lib/UserInterface/UserInterface.cpp",
+        "output": ".pio/build/uno/lib8f7/UserInterface/UserInterface.cpp.o"
+    },
+    {
+        "command": "/Users/pettruskonnoth/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/uno/src/main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega328p -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60119 -DARDUINO_AVR_UNO -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -Ilib/UserInterface -Ilib/LTC6813 -Ilib/LTC681x -Ilib/LT_SPI -Ilib/Linduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/libraries/SPI/src -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/cores/arduino -I/Users/pettruskonnoth/.platformio/packages/framework-arduino-avr/variants/standard src/main.cpp",
+        "directory": "/Users/pettruskonnoth/Documents/programming/bms-test",
+        "file": "src/main.cpp",
+        "output": ".pio/build/uno/src/main.cpp.o"
+    }
+]
